@@ -1,4 +1,4 @@
-Place any future ideas here.
+Place any future project ideas here.
 
 # Idea 1
 
